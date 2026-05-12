@@ -1,0 +1,4 @@
+string_match
+*.o
+*.out
+.DS_Store
